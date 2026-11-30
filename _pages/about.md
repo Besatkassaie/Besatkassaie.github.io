@@ -8,8 +8,8 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: <p></p>
-    <p>200 University Avenue West</p>
-    <p>Waterloo, ON N2L 3G1 Canada</p>
+    <p>School of Information and Computer Sciences - University of California, Irvine</p>
+    <p>Bren Hall, Irvine, CA 92697, USA</p>
 
 news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
